@@ -19,16 +19,18 @@ border = 2   # "border" of the square, number of "fixed" letters on each row,
              # DCBBBCD, with DC and CD being "fixed" letters
 
 for i in range(side, 0, -1):
-    #first and last rows are filled with (side of the square) times the nth letter of the alphabet
+    # first and last rows are filled with (side of the square) times the nth letter of the alphabet
     if i == 1 or i == side:
         print(f"{letters[n]}"*side)
     else:
         for j in range(n, n-left, -1):
+            # prints the "fixed" letters on the start of the row
             print(f"{letters[j]}", end="")
-        print(f"{letters[repeat]}" * (side-border), end="")
-        
+        # prints the letter to be repeated
+        print(f"{letters[repeat]}" * (side-border), end="")        
         right = j
         while right <= n:
+            #prints the "fixed" letters on the end of the row
             print(f"{letters[right]}", end="")
             right += 1
         print()
