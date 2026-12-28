@@ -9,7 +9,7 @@ n = int(input("Layers: "))
 side = 2*n-1 # length of each row of the square
 left = 1     # index of fixed letter on the left side of the row
 right = 1    # index of fixed letter on the right side of the row
-repeat = n-1 # letter to be repeated on each row
+repeat = n-1 # index of the letter to be repeated on each row
 border = 2   # "border" of the square, number of "fixed" letters on each row,
              # with "fixed" letter meaning letters to each side of the letter being repeated
              # for example:
